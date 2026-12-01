@@ -1,0 +1,61 @@
+.panel {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    width: 330px;
+    padding: 10px;
+    background-color: rgba(20, 26, 36, 0.88);
+    border-width: 2px;
+    border-color: rgb(77, 191, 255);
+    border-radius: 6px;
+}
+
+.title {
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: rgb(77, 191, 255);
+    margin-bottom: 6px;
+}
+
+.panel Label,
+.panel .unity-base-field__label,
+.panel .unity-foldout__text {
+    color: rgb(217, 242, 255);
+}
+
+.unity-base-field__label {
+    min-width: 95px;
+}
+
+.button-row {
+    flex-direction: row;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.btn {
+    flex-grow: 1;
+    height: 26px;
+}
+
+.btn-launch {
+    background-color: rgb(77, 191, 255);
+    color: rgb(10, 20, 30);
+    -unity-font-style: bold;
+}
+
+.btn:disabled {
+    opacity: 0.4;
+}
+
+.info {
+    font-size: 11px;
+    color: rgb(160, 190, 210);
+    margin-left: 4px;
+}
+
+.readout {
+    margin-top: 8px;
+    font-size: 13px;
+    white-space: normal;
+}

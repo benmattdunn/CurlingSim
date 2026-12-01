@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="panel" class="panel">
+        <ui:Label text="Stone launch" class="title" />
+        <ui:ScrollView name="scroll" mode="Vertical" class="scroll">
+
+        <ui:DropdownField name="cameraPick" label="Camera" />
+        <ui:DropdownField name="examplePreset" label="Example" />
+
+        <ui:Slider name="speed"   label="Speed (m/s)"  low-value="0"     high-value="4"    value="2.05" show-input-field="true" />
+        <ui:Slider name="angle"   label="Angle (°)"    low-value="-5"    high-value="5"    value="0"    show-input-field="true" />
+        <ui:Slider name="spin"    label="Spin (rad/s)" low-value="-60"   high-value="60"   value="0"    show-input-field="true" />
+        <ui:Slider name="release" label="Offset (m)"   low-value="-2.35" high-value="2.35" value="0"    show-input-field="true" />
+
+        <ui:VisualElement class="button-row">
+            <ui:Button name="launch" text="Launch" class="btn btn-launch" />
+            <ui:Button name="reset"  text="Reset"  class="btn" />
+        </ui:VisualElement>
+
+        <ui:Foldout name="forces-fold" text="Forces" value="false">
+            <ui:Toggle name="tglFriction" label="Slice friction" />
+            <ui:Toggle name="tglCurlAway" label="Curl away" />
+            <ui:Toggle name="tglGearOn"   label="Gear-on (AI)" />
+            <ui:Toggle name="tglRideOn"   label="Ride-on (AI)" />
+        </ui:Foldout>
+
+        <ui:Foldout name="ice-fold" text="Ice" value="false">
+            <ui:DropdownField name="icePreset" label="Preset" />
+            <ui:Label name="iceInfo" class="info" />
+        </ui:Foldout>
+
+        <ui:Foldout name="world-fold" text="World" value="false">
+            <ui:DropdownField name="planetPreset" label="Planet" />
+            <ui:Label name="gravityInfo" class="info" />
+        </ui:Foldout>
+
+        <ui:Foldout name="sweep-fold" text="Sweep" value="false">
+            <ui:Slider     name="sweepSplit" label="Split (side)" low-value="-1" high-value="1" value="0" show-input-field="true" />
+            <ui:FloatField name="sweepLeft"  label="Sweep left"  value="0" />
+            <ui:FloatField name="sweepRight" label="Sweep right"   value="0" />
+        </ui:Foldout>
+
+        </ui:ScrollView>
+        <ui:Label name="readout" class="readout" />
+    </ui:VisualElement>
+</ui:UXML>
